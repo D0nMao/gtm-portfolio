@@ -2,7 +2,7 @@
 
 I build outbound and go-to-market systems: an AI agent team that finds accounts with buying signals, verifies them before spending a single credit, writes 1:1 messages, checks them automatically, and sends on a throttle a human controls.
 
-This repo documents two systems I built and run in production (October to November 2026; data updated 18 Nov 2026), one per company, plus the operating model behind both. Everything here is sanitized: companies and people are anonymized, and all sample data is synthetic (`*.example.com`).
+This repo documents two systems I built and run in production (October to November 2026; metrics as of 18 Nov 2026, year-end review 26 Nov), one per company, plus the operating model behind both. Everything here is sanitized: companies and people are anonymized, and all sample data is synthetic (`*.example.com`).
 
 | | Company A | Company B |
 |---|---|---|
@@ -34,6 +34,10 @@ I report the meetings number as it is. Company A has 0. Company B has 4 requests
 - **Credits:** Apollo credits ran out on 18 Nov, so cold first touches are paused and the daily 45 go to follow-ups first.
 - **Source of truth:** the CRM had drifted (20 accounts marked "no first touch" had already had two emails), so every batch is now cross-checked against Gmail, not against the CRM field.
 
+## Year-end status (26 Nov 2026)
+
+This review adds no new campaign metrics: the numbers above are the last measured ones (18 Nov), when first touches were paused for lack of Apollo credits. What changed since is the process layer: the CRM-versus-Gmail rule is now an SOP ([P18](sops/P18-batch-crosscheck.md), [case 06](cases/06-crm-vs-gmail-source-of-truth/)), and the copy validator has tests. Still open going into January: a real A/B of the copy angles (the sample so far is too small), a meeting for Company A, a closed deal for Company B, and the Gemini and Maps re-tests.
+
 ## Case studies
 
 | # | Case | What it shows |
@@ -43,6 +47,7 @@ I report the meetings number as it is. Company A has 0. Company B has 4 requests
 | 03 | [Deliverability and a throttled sender](cases/03-deliverability-and-throttled-sender/) | From the spam folder to 10/10, and an Apps Script that sends like a person |
 | 04 | [Launching a local B2B line](cases/04-local-b2b-launch-geo/) | Domain setup, landing page, Google profile, AI-search (GEO) baseline and reviews |
 | 05 | [Incident: wrong recipient on threaded follow-ups](cases/05-incident-thread-recipient/) | A real bug, how it was caught, and how the process was demoted until it is fixed |
+| 06 | [CRM vs Gmail: which one is the source of truth](cases/06-crm-vs-gmail-source-of-truth/) | 20 accounts the CRM called untouched had already had two emails; the cross-check that now runs before every batch |
 
 ## How it is built
 
@@ -56,10 +61,10 @@ I report the meetings number as it is. Company A has 0. Company B has 4 requests
   - `throttled-sender.gs`: Gmail drafts sent one at a time, inside business hours, with a daily cap and a kill switch.
   - `radar-himalayas.js`: a job-board signal radar.
   - `radar-ats.js`: polls ~90 public company job boards (list from the open `spanish-top-tech-companies` dataset); `--mode leads` finds the roles we place, default mode finds remote roles open to LatAm with disclosed USD/EUR pay.
-  - `validate-copy.js`: catches repeated phrasing, banned phrases and length problems across a batch.
+  - `validate-copy.js`: catches repeated phrasing, banned phrases and length problems across a batch. Covered by tests: `npm test`.
   - `sanitize-check.js`: the gate this repo runs before every commit.
 - **[Agents](agents/):** the role specs for each agent.
-- **[SOPs](sops/):** the SOP template and one full example.
+- **[SOPs](sops/):** the SOP template and two full examples ([P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check).
 
 ## Design principles
 

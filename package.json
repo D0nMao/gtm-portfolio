@@ -1,0 +1,10 @@
+{
+  "name": "gtm-portfolio",
+  "private": true,
+  "description": "Tools and tests for the GTM engineering portfolio",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "sanitize": "node tools/sanitize-check.js"
+  },
+  "license": "MIT"
+}
