@@ -36,7 +36,7 @@ I report the meetings number as it is. Company A has 0. Company B has 4 requests
 
 ## Year-end status (26 Nov 2026)
 
-This review adds no new campaign metrics: the numbers above are the last measured ones (18 Nov), when first touches were paused for lack of Apollo credits. What changed since is the process layer: the CRM-versus-Gmail rule is now an SOP ([P18](sops/P18-batch-crosscheck.md), [case 06](cases/06-crm-vs-gmail-source-of-truth/)), and the copy validator has tests. Still open going into January: a real A/B of the copy angles (the sample so far is too small), a meeting for Company A, a closed deal for Company B, and the Gemini and Maps re-tests.
+This review adds no new campaign metrics: the numbers above are the last measured ones (18 Nov), when first touches were paused for lack of Apollo credits. What changed since is the process layer: the CRM-versus-Gmail rule is now an SOP ([P18](sops/P18-batch-crosscheck.md), [case 06](cases/06-crm-vs-gmail-source-of-truth/)), and the copy validator has tests. Still open going into January: a real A/B of the copy angles (the sample so far is too small; the pre-registered design is [AB-01](docs/experiments/ab-01-copy-angle.md)), a meeting for Company A, a closed deal for Company B, and the Gemini and Maps re-tests.
 
 ## Case studies
 
