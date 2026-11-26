@@ -72,7 +72,14 @@ Because the test can't be conclusive in one month, it runs in **stages**, and ea
 
 ## What I log
 
-Add one column to the run log: `arm` (A or B). Per lead: arm, first-touch date, replies with date and class (positive, neutral, negative, auto-reply), bounce, and the signal that qualified it. Recipient emails never go in the repo.
+Two tables, loaded and checked by `npm run outcomes` ([tools/outcomes-sql.js](../../tools/outcomes-sql.js), queries in [sql/outcome-queries.sql](../../sql/outcome-queries.sql)):
+
+- **`touches.csv`**, one row per email sent: lead, date, first touch or follow-up, step, arm (A or B), the signal that qualified the lead (type and age in days), company size band, score, the date its contact was last verified, and bounce. The lead's attributes live on its first-touch row.
+- **`replies.csv`**, one row per reply: the agent's proposed class, objection and confidence next to the human's decision, what the reply points to (positioning, personalization, content gap, offer gap, targeting) and what the owner did about it ([SOP P21](../../sops/P21-reply-classification.md)). Only the human's class counts as an outcome. Classes: positive, neutral, negative, auto-reply.
+
+The shape is shown with synthetic data in `data/sample-touches.csv` and `data/sample-replies.csv`; the numbers in them are made up and mean nothing. Recipient emails, names and reply text never go in the repo: `lead_id` is an internal reference.
+
+Capture starts with the first AB-01 send, so the arm and the signal are recorded at send time rather than reconstructed later.
 
 ## Risks and how they're handled
 

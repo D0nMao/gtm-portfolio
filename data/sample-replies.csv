@@ -1,0 +1,8 @@
+lead_id,reply_date,agent_class,agent_objection,agent_confidence,human_class,human_objection,points_to,owner_action,note
+L001,2026-12-02,positive,none,high,positive,none,none,call_booked,asks for a call
+L002,2026-12-03,negative,hire_directly_no_agencies,high,negative,hire_directly_no_agencies,positioning,no_action,
+L003,2026-12-03,auto_reply,none,high,auto_reply,none,none,no_action,out of office
+L004,2026-12-08,neutral,timing_not_now,medium,neutral,timing_not_now,none,replied,
+L005,2026-12-04,positive,none,low,neutral,wrong_person,targeting,replied,agent read a referral as positive; the named person is not the decision maker
+L007,2026-12-05,neutral,timing_not_now,medium,,,,,pending human review
+L006,2026-12-09,negative,opt_out,high,negative,opt_out,none,suppressed,asked to be removed

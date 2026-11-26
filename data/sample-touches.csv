@@ -1,0 +1,14 @@
+lead_id,touch_date,kind,step,arm,signal_type,signal_age_days,size_band,score,verified_date,bounce
+L001,2026-12-01,first,1,A,open_latam,16,11-50,7,2026-11-28,no
+L002,2026-12-01,first,1,B,senior_role,4,1-10,6,2026-11-27,no
+L003,2026-12-02,first,1,A,open_latam,15,11-50,5,2026-11-29,no
+L004,2026-12-02,first,1,B,senior_role,9,11-50,8,2026-11-29,no
+L005,2026-12-02,first,1,A,open_latam,2,1-10,6,2026-11-30,no
+L006,2026-12-03,first,1,B,senior_role,20,11-50,5,2026-09-20,no
+L007,2026-12-03,first,1,A,open_latam,14,1-10,7,2026-11-30,no
+L008,2026-12-03,first,1,B,senior_role,3,11-50,6,2026-11-30,yes
+L001,2026-12-04,followup,2,A,,,,,,no
+L002,2026-12-04,followup,2,B,,,,,,no
+L004,2026-12-05,followup,2,B,,,,,,no
+L006,2026-12-08,followup,2,B,,,,,,no
+L007,2026-12-08,followup,2,A,,,,,,no

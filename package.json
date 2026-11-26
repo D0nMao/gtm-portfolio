@@ -6,7 +6,8 @@
     "test": "node --test \"tests/*.test.js\"",
     "sanitize": "node tools/sanitize-check.js",
     "eval": "node tools/eval-copy.js",
-    "sql": "node tools/run-log-sql.js"
+    "sql": "node tools/run-log-sql.js",
+    "outcomes": "node tools/outcomes-sql.js"
   },
   "license": "MIT"
 }

@@ -56,7 +56,11 @@ This review adds no new campaign metrics: the numbers above are the last measure
   - a process registry, with one human owner per process;
   - SOPs on a fixed template;
   - an automation ladder (A0 assisted to A3 autonomous);
-  - run logs, and deviations that become test cases.
+  - run logs, and deviations that become test cases;
+  - leading and lagging indicators, and the evidence rules for changing the system;
+  - one record per lead, and one design shared across brands with the data kept apart.
+- **[Plays](plays/):** a common template for one repeatable motion (signal, who, free checks, spend, message rules, gates, metrics, evidence) and the first play written on it, [PL01](plays/PL01-open-latam-posting.md).
+- **[Research notes](docs/research/recursive-gtm-notes.md):** what the "recursive GTM" sessions of October 2026 offered, what was taken, what was left, and why this system keeps a human in the loop.
 - **[Tools](tools/):** the code that runs in production, translated and sanitized:
   - `throttled-sender.gs`: Gmail drafts sent one at a time, inside business hours, with a daily cap and a kill switch.
   - `radar-himalayas.js`: a job-board signal radar.
@@ -64,9 +68,10 @@ This review adds no new campaign metrics: the numbers above are the last measure
   - `validate-copy.js`: catches repeated phrasing, banned phrases and length problems across a batch. Covered by tests: `npm test`.
   - `eval-copy.js`: scores the copy validator against a labeled golden set ([data/golden/](data/golden/)): precision and recall per finding category, plus known gaps (a paraphrased template the validator misses). `npm run eval`.
   - `run-log-sql.js`: loads the run log into in-memory SQLite and runs the queries in [sql/](sql/run-log-queries.sql): deviation rate by process and executor, credits and human minutes, weekly totals, credits spent without an approver. `npm run sql`.
+  - `outcomes-sql.js`: the data AB-01 needs. Loads what was sent (`touches`, with each lead's signal and verification date) and what came back (`replies`: the agent's proposed class next to the human's decision, what the reply points to, and what the owner did), validates both, and runs the queries in [sql/](sql/outcome-queries.sql): positive-reply rate by arm, stage progress, objections, agent-vs-human agreement, replies by follow-up step, a timeline per lead, stale verification, cost per positive reply, bounce guardrail. Sample data is synthetic. `npm run outcomes`.
   - `sanitize-check.js`: the gate this repo runs before every commit.
 - **[Agents](agents/):** the role specs for each agent.
-- **[SOPs](sops/):** the SOP template and four full examples: [P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check, [P19](sops/P19-copy-qa.md) copy QA, [P20](sops/P20-deliverability.md) deliverability.
+- **[SOPs](sops/):** the SOP template and five full examples: [P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check, [P19](sops/P19-copy-qa.md) copy QA, [P20](sops/P20-deliverability.md) deliverability, [P21](sops/P21-reply-classification.md) reply classification (written for AB-01, not yet run on real replies).
 
 ## Design principles
 

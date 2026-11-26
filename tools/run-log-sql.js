@@ -88,4 +88,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = { parseCsv };
+module.exports = { parseCsv, load, COLS, NUM };
