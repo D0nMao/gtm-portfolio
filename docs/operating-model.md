@@ -7,7 +7,7 @@ The agents are the easy part. What decides whether the output is consistent is t
 
 This layer fixes that. It is adapted from standard process management: SOPs, RACI and the PDCA cycle.
 
-Status in November 2026: the registry, the SOP template, the run log and the copy validator (now with tests) are **live**. Two SOPs are written on the template ([P17](../sops/P17-gmail-drafts.md), [P18](../sops/P18-batch-crosscheck.md)); the SOPs for the rest of the busiest processes and the watchers are **in progress**.
+Status in November 2026: the registry, the SOP template, the run log and the copy validator (now with tests) are **live**. Four SOPs are written on the template ([P17](../sops/P17-gmail-drafts.md), [P18](../sops/P18-batch-crosscheck.md), [P19](../sops/P19-copy-qa.md), [P20](../sops/P20-deliverability.md)); the SOPs for the rest of the processes and the watchers are **in progress**.
 
 ## 1. Process registry
 

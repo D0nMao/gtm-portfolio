@@ -64,7 +64,7 @@ This review adds no new campaign metrics: the numbers above are the last measure
   - `validate-copy.js`: catches repeated phrasing, banned phrases and length problems across a batch. Covered by tests: `npm test`.
   - `sanitize-check.js`: the gate this repo runs before every commit.
 - **[Agents](agents/):** the role specs for each agent.
-- **[SOPs](sops/):** the SOP template and two full examples ([P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check).
+- **[SOPs](sops/):** the SOP template and four full examples: [P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check, [P19](sops/P19-copy-qa.md) copy QA, [P20](sops/P20-deliverability.md) deliverability.
 
 ## Design principles
 
