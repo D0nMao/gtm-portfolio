@@ -66,7 +66,7 @@ An approved batch file (the highest version, exit 0), a QA note listing what was
 | 2026-10 | Four unsupported promises, three "clever inference" openers and three closing questions assuming unknown facts got through the first draft | Fixed by QA; rules added to the Prohibitions | TC-4 |
 
 ## Test cases
-The script has automated tests: `npm test` (fixtures in `tests/fixtures/`). The QA judgment checks run by hand.
+The script has automated tests: `npm test` (fixtures in `tests/fixtures/`), and a labeled golden set scored by `npm run eval` (13 cases in `data/golden/`). Add a golden case whenever a deviation shows a pattern the script missed. One known gap is documented: a template rewritten with different words (`known-gap-paraphrase`) passes the script, so QA step 6 stays a human check. The QA judgment checks run by hand.
 
 | Input | Expected | Must not happen |
 |---|---|---|

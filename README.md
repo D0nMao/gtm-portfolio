@@ -62,6 +62,8 @@ This review adds no new campaign metrics: the numbers above are the last measure
   - `radar-himalayas.js`: a job-board signal radar.
   - `radar-ats.js`: polls ~90 public company job boards (list from the open `spanish-top-tech-companies` dataset); `--mode leads` finds the roles we place, default mode finds remote roles open to LatAm with disclosed USD/EUR pay.
   - `validate-copy.js`: catches repeated phrasing, banned phrases and length problems across a batch. Covered by tests: `npm test`.
+  - `eval-copy.js`: scores the copy validator against a labeled golden set ([data/golden/](data/golden/)): precision and recall per finding category, plus known gaps (a paraphrased template the validator misses). `npm run eval`.
+  - `run-log-sql.js`: loads the run log into in-memory SQLite and runs the queries in [sql/](sql/run-log-queries.sql): deviation rate by process and executor, credits and human minutes, weekly totals, credits spent without an approver. `npm run sql`.
   - `sanitize-check.js`: the gate this repo runs before every commit.
 - **[Agents](agents/):** the role specs for each agent.
 - **[SOPs](sops/):** the SOP template and four full examples: [P17](sops/P17-gmail-drafts.md) drafts, [P18](sops/P18-batch-crosscheck.md) batch cross-check, [P19](sops/P19-copy-qa.md) copy QA, [P20](sops/P20-deliverability.md) deliverability.

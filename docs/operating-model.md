@@ -73,7 +73,7 @@ There is one CSV row per run, written even when the run fails. Columns:
 - credits spent;
 - human minutes.
 
-This is what turns "it feels like it works" into numbers.
+This is what turns "it feels like it works" into numbers. `tools/run-log-sql.js` loads the log into SQLite and answers the monthly-review questions: deviation rate by process and executor, credits and human minutes, and any credit spent without an approver (`npm run sql`).
 
 ## 5. Deviations become test cases
 

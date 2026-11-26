@@ -4,7 +4,9 @@
   "description": "Tools and tests for the GTM engineering portfolio",
   "scripts": {
     "test": "node --test \"tests/*.test.js\"",
-    "sanitize": "node tools/sanitize-check.js"
+    "sanitize": "node tools/sanitize-check.js",
+    "eval": "node tools/eval-copy.js",
+    "sql": "node tools/run-log-sql.js"
   },
   "license": "MIT"
 }

@@ -1,0 +1,16 @@
+{
+  "_doc": "Golden set for tools/validate-copy.js. 'expect' = finding categories the validator should raise on that file. 'human' (optional) = what a human reviewer would flag; when it differs from 'expect' the case is a documented known gap, not a failure. Categories: banned, template-error, template-warn, fulltime, length.",
+  "clean-two": { "expect": [] },
+  "greeting-repeats-allowed": { "expect": [] },
+  "near-miss-dedication": { "expect": [] },
+  "banned-dedicated": { "expect": ["banned"] },
+  "banned-emdash": { "expect": ["banned"] },
+  "banned-weekday": { "expect": ["banned"] },
+  "template-three": { "expect": ["template-error"] },
+  "template-two": { "expect": ["template-warn"] },
+  "fulltime-missing": { "expect": ["fulltime"] },
+  "fulltime-twice": { "expect": ["fulltime"] },
+  "length-too-short": { "expect": ["length"] },
+  "length-too-long": { "expect": ["length"] },
+  "known-gap-paraphrase": { "expect": [], "human": ["template-warn"] }
+}
