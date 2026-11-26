@@ -35,6 +35,12 @@ Option C, with these conditions:
 2. Use Hunter's free tier (about 50 credits a month, per third-party sources) only to check doubtful emails, once its connector is authorized.
 3. In parallel, attack the real limit, lead supply. The Apollo connector exposes a job-postings-by-organization lookup that could be tried as a second signal source next to `tools/radar-ats.js`, whose company list skews large.
 
+## Update, 26 Nov: Apollo balance and a failed test
+
+- I tried the job-postings-by-organization lookup on one public company as a second-signal test. It did not run: Apollo returned a credits-exhausted error with a balance of 0. No credit was spent and no postings data came back, so this source is **still untested**.
+- The error reports the next billing cycle starts on **30 Nov 2026**. If the plan renews credits each cycle, there is less urgency to pay before then. How many credits arrive is unconfirmed.
+- Next steps: after 30 Nov, read the real balance (the usage-stats call costs no credits), then repeat the one-credit job-postings test and record the shape of the data.
+
 ## Unconfirmed facts (verify before paying)
 
 - Plan credit allowances conflict across sources: the free plan is quoted anywhere from 900 to 1,200 credits a year, and Basic from 900 to 2,500 a month.
