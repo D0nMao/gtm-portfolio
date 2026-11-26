@@ -1,6 +1,6 @@
 # Experiment AB-01: copy angle (pre-registered design)
 
-**Status:** designed 26 Nov 2026, angles confirmed by the owner 26 Nov 2026, not yet run. Planned for January 2027. Still open: the first-touch share of the daily cap and lead supply (see "Open decisions").
+**Status:** designed 26 Nov 2026, angles confirmed by the owner 26 Nov 2026, not yet run. Planned for January 2027. First-touch share of the daily cap approved (20 of 45). Still open: lead supply and the Apollo credits decision (see "Open decisions").
 **Company:** A (US, English, cold email, one mailbox).
 **Why this exists:** 234 emails under the new copy checks (54 first touches) produced 2 replies and 0 meetings. That is too few to say anything about the copy. This design fixes what will be measured, how big the sample must be, and what counts as a result, **before** any email is sent, so the outcome can't be bent afterward.
 
@@ -88,6 +88,6 @@ Add one column to the run log: `arm` (A or B). Per lead: arm, first-touch date, 
 ## Open decisions for the owner
 
 1. ~~Confirm the two angles.~~ **Confirmed 26 Nov 2026:** A (open posting in LatAm) and B (senior sales, SDR or support role).
-2. Decide the reserved first-touch share of the daily cap. Proposal, pending the owner: reserve 20 of the 45 daily sends for first touches at the start (about 10 a day per arm), and lower it as follow-ups for those leads come due, recording the real split each day. At 10 first touches a day, stage 1 (100 per arm, 200 leads) takes about 20 business days, so it fits January only if lead supply holds.
+2. ~~Decide the reserved first-touch share of the daily cap.~~ **Approved 26 Nov 2026 (20 of 45):** reserve 20 of the 45 daily sends for first touches at the start (about 10 a day per arm), and lower it as follow-ups for those leads come due, recording the real split each day. At 10 first touches a day, stage 1 (100 per arm, 200 leads) takes about 20 business days, so it fits January only if lead supply holds.
 3. Decide how the Apollo credits question is resolved, since it limits lead supply ([decision 001](../decisions/001-lead-sourcing-and-credits.md)).
 4. Optional second test later: one signal vs two stacked signals in scoring. Not in this experiment, to keep one change at a time.
